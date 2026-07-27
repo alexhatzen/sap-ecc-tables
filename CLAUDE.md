@@ -32,6 +32,14 @@ Add rows to `data/tables_master_list.csv`, then run
 `--force`) and rate-limited/polite toward leanx.eu. Rebuild `INDEX.md` with
 `scripts/build_index.py` (offline, reads frontmatter only).
 
+## Skills
+
+`.claude/skills/sap-data-model/` — given a business use case, identifies which tables
+and columns from this library are needed and explains how to join them (header/item/flow
+key conventions, not just the scraped FK check-table data). Its
+`references/business-process-map.md` encodes standard SAP join patterns (O2C, P2P, R2R,
+production, PM, QM, WM, HR) that aren't derivable from the scraped FK sections alone.
+
 ## Known source quirks (scripts/scrape_tables.py handles these)
 
 - Foreign-key table rows are one-row-per-join-key-column, so composite check

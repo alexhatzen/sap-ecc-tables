@@ -41,6 +41,15 @@ table type, and module/package metadata are not exposed by leanx.eu table
 pages. `module` in the frontmatter comes from our own curated master list, not
 from the source.
 
+## Data model / use-case advisor skill
+
+`.claude/skills/sap-data-model/` is a Claude Code skill: ask "which tables and fields do
+I need for [business use case]" or "how do I connect X to Y" and it will identify the
+relevant tables in this library, the specific columns needed, and the join keys —
+including standard header/item/document-flow join patterns (e.g. `VBAK.VBELN =
+VBAP.VBELN`) that aren't captured in the per-table "Foreign Key Relationships" sections,
+since those only record check-table validations.
+
 ## Extending the library
 
 1. Add a row to `data/tables_master_list.csv` (`table_name,module,tier,notes`).
