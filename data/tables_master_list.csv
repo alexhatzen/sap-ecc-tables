@@ -1,0 +1,247 @@
+table_name,module,tier,notes
+T000,BASIS,1,Clients
+T001,BASIS,1,Company codes
+T001W,BASIS,1,Plants/branches
+T001K,BASIS,1,Valuation areas
+T001L,BASIS,1,Storage locations
+T001B,BASIS,2,Posting period variants
+T005,BASIS,1,Countries
+T005T,BASIS,2,Country names
+T005U,BASIS,2,Regions (states/provinces)
+T006,BASIS,1,Units of measurement
+T006A,BASIS,2,Unit of measure conversion
+T007A,BASIS,2,Tax keys
+T007S,BASIS,2,Tax code names
+T008,BASIS,2,Cash discount base date terms
+T009,BASIS,1,Fiscal year variants
+T009B,BASIS,2,Fiscal year variant periods
+T012,BASIS,2,House banks
+T012K,BASIS,2,House bank accounts
+T023,BASIS,1,Material groups
+T023T,BASIS,2,Material group texts
+T024,BASIS,1,Purchasing groups
+T134,BASIS,1,Material types
+T134T,BASIS,2,Material type texts
+T179,BASIS,2,Product hierarchies
+T880,BASIS,2,Global company data
+TCURC,BASIS,1,Currency codes
+TCURR,BASIS,1,Exchange rates
+TCURT,BASIS,2,Currency texts
+TCURX,BASIS,2,Currency decimal places
+TSTC,BASIS,2,Transaction codes
+TSTCT,BASIS,2,Transaction code texts
+TADIR,BASIS,2,Repository objects directory
+DD01L,BASIS,2,Domain catalog
+DD02L,BASIS,2,Table catalog
+DD03L,BASIS,2,Table fields catalog
+DD04L,BASIS,2,Data element catalog
+DD07L,BASIS,2,Domain fixed values
+USR01,BASIS,2,User master (runtime data)
+USR02,BASIS,2,User logon data
+USR04,BASIS,2,User authorization data
+USR21,BASIS,2,User address assignment
+AGR_USERS,BASIS,2,Role assignment to users
+ADRC,BASIS,1,Addresses (business address services)
+ADRP,BASIS,2,Person addresses
+NRIV,BASIS,2,Number range intervals
+STXH,BASIS,2,SAPscript text file header
+STXL,BASIS,2,SAPscript text file lines
+TFDIR,BASIS,2,Function module directory
+E070,BASIS,2,Transport request header
+E071,BASIS,2,Transport request objects
+TVARVC,BASIS,2,Variant table (TVARVC values)
+BKPF,FI,1,Accounting document header
+BSEG,FI,1,Accounting document segment (line items)
+BSIK,FI,1,Vendor open items
+BSAK,FI,2,Vendor cleared items
+BSID,FI,1,Customer open items
+BSAD,FI,2,Customer cleared items
+BSIS,FI,2,GL account open items
+BSAS,FI,2,GL account cleared items
+SKA1,FI,1,GL account master (chart of accounts)
+SKAT,FI,1,GL account master text
+SKB1,FI,1,GL account master (company code)
+KNA1,FI,1,Customer master general data
+KNB1,FI,1,Customer master company code data
+KNVP,FI,2,Customer partner functions
+KNBK,FI,2,Customer bank details
+KNB4,FI,2,Customer payment history
+KNC1,FI,2,Customer transaction figures
+KNC3,FI,2,Customer special GL transaction figures
+LFA1,FI,1,Vendor master general data
+LFB1,FI,1,Vendor master company code data
+LFBK,FI,2,Vendor bank details
+LFM1,FI,2,Vendor purchasing org data
+LFC1,FI,2,Vendor transaction figures
+LFC3,FI,2,Vendor special GL transaction figures
+FAGLFLEXA,FI,2,New GL actual line items
+FAGLFLEXT,FI,2,New GL totals table
+GLT0,FI,2,GL totals (classic GL)
+T003,FI,2,FI document types
+T030,FI,2,Standard accounts table
+T042Z,FI,2,Payment methods per company code
+T074,FI,2,Special GL indicator properties
+T074T,FI,2,Special GL indicator texts
+TTXD,FI,2,Tax jurisdiction structure
+BSEC,FI,2,One-time customer/vendor data
+ANLA,FI,1,Asset master record
+ANLB,FI,2,Asset depreciation terms
+ANLC,FI,2,Asset value fields
+ANEP,FI,2,Asset line items
+ANEA,FI,2,Asset transaction line items
+ANEK,FI,2,Asset document header
+ANKA,FI,2,Asset classes
+ANKT,FI,2,Asset class descriptions
+PAYR,FI,2,Payment medium file
+REGUH,FI,2,Payment run header
+REGUP,FI,2,Payment run items
+BNKA,FI,2,Bank master data
+BSET,FI,2,Tax data document line items
+TBSL,FI,2,Posting keys
+COEP,CO,1,CO object line items (actual/plan)
+COBK,CO,1,CO document header
+CSKS,CO,1,Cost center master
+CSKT,CO,1,Cost center texts
+CSSK,CO,2,Cost center/cost element assignment
+CSKB,CO,2,Cost element master (CO area)
+CSKU,CO,2,Cost element texts
+COSP,CO,1,CO totals - external postings
+COSS,CO,1,CO totals - internal postings
+CSLA,CO,2,Activity type master
+CSLT,CO,2,Activity type texts
+KEKO,CO,2,Product costing header
+KEPH,CO,2,Cost component split
+COBRA,CO,2,Settlement rule
+COBRB,CO,2,Settlement rule distribution
+AUFK,CO,1,Order master data (internal/production/CO orders)
+COSL,CO,2,CO-OM activity type postings
+CEPC,CO,2,Profit center master
+CEPCT,CO,2,Profit center texts
+TKA01,CO,2,Controlling areas
+CRCO,CO,2,Assignment of work center to cost center
+COKA,CO,2,CO object: control data for cost elements
+COKL,CO,2,CO object: control data for activity types
+MARA,MM,1,General material data
+MARC,MM,1,Plant data for material
+MARD,MM,1,Storage location data for material
+MAKT,MM,1,Material descriptions
+MBEW,MM,1,Material valuation
+MBEWH,MM,2,Material valuation history
+MVKE,MM,2,Material master sales data
+MARM,MM,2,Units of measure for material
+MLGN,MM,2,Material WM inventory data
+MLGT,MM,2,Material WM storage type data
+EKKO,MM,1,Purchasing document header
+EKPO,MM,1,Purchasing document item
+EKET,MM,1,Scheduling agreement schedule lines
+EKBE,MM,1,Purchase order history
+EKKN,MM,2,Purchasing document account assignment
+EKAB,MM,2,Release documentation for purchase order
+EKPV,MM,2,Shipping-specific data on purchasing document item
+EBAN,MM,1,Purchase requisition
+EORD,MM,2,Purchasing source list
+EINA,MM,2,Purchasing info record (general)
+EINE,MM,2,Purchasing info record (purchasing org)
+MSEG,MM,1,Material document item
+MKPF,MM,1,Material document header
+RESB,MM,1,Reservations
+MCHA,MM,2,Batches
+MCHB,MM,2,Batch stocks
+MSKA,MM,2,Sales order stock
+MSPR,MM,2,Project stock
+MSLB,MM,2,Vendor consignment stock
+MKOL,MM,2,Special stock at vendor
+MOFF,MM,2,Missing material masters
+MDKP,MM,2,MRP document header
+MDTB,MM,2,MRP table structure
+MVER,MM,2,Material consumption
+T156,MM,2,Movement type texts
+T157E,MM,2,Movement type/reason code texts
+T161,MM,2,Purchasing document types
+T161T,MM,2,Purchasing document type texts
+VBAK,SD,1,Sales document header
+VBAP,SD,1,Sales document item
+VBEP,SD,1,Sales document schedule line
+VBFA,SD,1,Sales document flow
+VBPA,SD,2,Sales document partners
+VBKD,SD,2,Sales document business data
+VBUK,SD,2,Sales document header status
+VBUP,SD,2,Sales document item status
+VBUV,SD,2,Incomplete sales documents
+LIKP,SD,1,Delivery header
+LIPS,SD,1,Delivery item
+VBRK,SD,1,Billing document header
+VBRP,SD,1,Billing document item
+KONV,SD,1,Pricing conditions (transaction data)
+KONP,SD,2,Pricing conditions (master data)
+KONA,SD,2,Pricing agreements
+KNVV,SD,1,Customer master sales data
+TVAK,SD,2,Sales document types
+TVAP,SD,2,Sales document item categories
+TVKO,SD,2,Sales organizations
+TVKOT,SD,2,Sales organization texts
+TVTW,SD,2,Distribution channels
+TVTWT,SD,2,Distribution channel texts
+TVFKT,SD,2,Billing type texts
+VTFA,SD,2,Document flow (SD)
+AFKO,PP,1,Order header (production order)
+AFPO,PP,1,Order item (production order)
+AFVC,PP,2,Order operations (routing/network)
+AFVV,PP,2,Order operation quantities and dates
+AFRU,PP,2,Order confirmations
+PLAF,PP,1,Planned orders
+MAPL,PP,2,Task list-material allocation
+PLKO,PP,2,Task list header
+PLPO,PP,2,Task list operations
+STKO,PP,1,Bill of material (BOM) header
+STPO,PP,1,Bill of material (BOM) item
+STAS,PP,2,BOM item selection
+MAST,PP,2,Material-to-BOM link
+CRHD,PP,1,Work center header
+CRTX,PP,2,Work center text
+JEST,PP,2,Object status (individual)
+JCDS,PP,2,Change documents for object status
+EQUI,PM,1,Equipment master
+EQUZ,PM,2,Equipment time segment
+ILOA,PM,2,PM object location/account assignment
+IFLOT,PM,1,Functional location
+IFLOTX,PM,2,Functional location description
+ITOB,PM,2,Technical object general data
+IHPA,PM,2,Technical object partners
+VIQMEL,PM,1,Notification header (view)
+VIQMFE,PM,2,Notification item (view)
+QMEL,PM,2,Notification (base table)
+QMFE,PM,2,Notification item (base table)
+QALS,QM,1,Inspection lot
+QAVE,QM,2,Inspection results
+QASE,QM,2,Inspection sample
+QAMR,QM,2,Quality characteristic results
+QMAT,QM,2,Material/QM info record
+QPCT,QM,2,Catalog codes
+QPGR,QM,2,Code groups
+LAGP,WM,1,Storage bin
+LQUA,WM,1,Quants
+LTAK,WM,1,Transfer order header
+LTAP,WM,1,Transfer order item
+T300,WM,2,Warehouse numbers
+LEIN,WM,2,Storage units
+T331,WM,2,Storage types
+T333,WM,2,Storage sections
+PA0000,HR,2,Actions infotype
+PA0001,HR,1,Organizational assignment infotype
+PA0002,HR,1,Personal data infotype
+PA0006,HR,2,Addresses infotype
+PA0008,HR,1,Basic pay infotype
+PA0009,HR,2,Bank details infotype
+PA0014,HR,2,Recurring payments/deductions infotype
+PA0041,HR,2,Date specifications infotype
+PA0105,HR,2,Communication (email/phone) infotype
+T500P,HR,2,Personnel areas
+T503,HR,2,Employee groups/subgroups
+T527X,HR,2,Organizational units text
+T001P,HR,2,Personnel subareas
+T512T,HR,2,Wage type texts
+T512W,HR,2,Wage type valuation
+PROJ,PS,1,Project definition
+PRPS,PS,1,WBS element
+PRHI,PS,2,WBS element hierarchy
